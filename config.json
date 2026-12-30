@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "daily_rewards": [50, 75, 100, 125, 150, 200, 300],
+  "powerups": {
+    "start_amount": 2,
+    "prices": { "swap": 50, "hammer": 100, "shake": 100, "upgrade": 200 }
+  },
+  "orders": { "coin_step": 5, "watermelon_coins": 30 },
+  "ads": { "rounds_per_interstitial": 2 }
+}
