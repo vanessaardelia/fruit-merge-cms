@@ -1,10 +1,10 @@
 # fruit-merge-cms
 
-Remote config for Pop Market: Fruit Merge. The game does not read it yet.
+Remote config for Pop Market: Fruit Merge. The game reads it at start.
 
 | Key | Meaning |
 |---|---|
-| `version` | Format version |
+| `version` | Version of the content. Raise it by 1 after each change |
 | `daily_rewards` | Coins for check-in day 1 to 7, then it starts again |
 | `powerups.start_amount` | Free helpers of each kind for a new player |
 | `powerups.prices` | Price in coins, used by the shop and the refill popup |
